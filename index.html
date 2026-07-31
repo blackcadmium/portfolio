@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicky Kumar | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Ambient Glowing Background & Particle Canvas -->
+    <div class="ambient-glow">
+        <div class="glow-orb glow-purple"></div>
+        <div class="glow-orb glow-skyblue"></div>
+        <canvas id="particleCanvas"></canvas>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-logo">VKY<span>.</span></div>
+        <nav class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact" class="nav-btn">Contact Me</a>
+        </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="main-layout">
+
+        <!-- Hero Section -->
+        <section id="about" class="hero-section">
+            <div class="badge">
+                <span class="badge-dot"></span>
+                Available for Opportunities
+            </div>
+            <h1 class="hero-title">Hi, I'm <span class="gradient-text">Vicky Kumar</span></h1>
+            <p class="hero-subtitle">A passionate developer crafting modern, high-performance web applications with stunning visual UI and smooth interactive experiences.</p>
+            
+            <div class="cta-group">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title">Core Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">⚡</div>
+                    <h3>Frontend Engineering</h3>
+                    <p>HTML5, Modern CSS, JavaScript (ES6+), React, Glassmorphism UI/UX design.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🛠️</div>
+                    <h3>Backend Development</h3>
+                    <p>Python, FastAPI, Node.js, RESTful API architecture, Database integrations.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🚀</div>
+                    <h3>Performance & Motion</h3>
+                    <p>60fps CSS/Canvas animations, responsive layout systems, Web Performance Optimization.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-tag">AI / ML Project</div>
+                    <h3>AI Salary Predictor</h3>
+                    <p>High-end predictive web app integrated with machine learning models and FastAPI backend.</p>
+                    <div class="tech-stack">
+                        <span>FastAPI</span>
+                        <span>Python</span>
+                        <span>JavaScript</span>
+                        <span>CSS3</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-tag">Web Application</div>
+                    <h3>Interactive SaaS Dashboard</h3>
+                    <p>Fluent-designed dynamic interface built with dark purple & sky-blue atmospheric glow aesthetics.</p>
+                    <div class="tech-stack">
+                        <span>HTML5</span>
+                        <span>Canvas</span>
+                        <span>Glassmorphism</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+       <!-- Contact Section -->
+<section id="contact" class="section">
+    <div class="contact-card">
+        <h2>Let's Work Together</h2>
+        <p>Have an idea or project in mind? Reach out and let's build something exceptional.</p>
+        
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+            <!-- Your Web3Forms Access Key -->
+            <input type="hidden" name="access_key" value="678135f0-793a-40b3-9368-71907569d319">
+            
+            <!-- Email Subject Line -->
+            <input type="hidden" name="subject" value="New Portfolio Message for VKY">
+
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+                <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" id="submitBtn" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+    </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Vicky Kumar. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
